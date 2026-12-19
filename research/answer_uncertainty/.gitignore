@@ -1,3 +1,6 @@
 __pycache__/
 minimal_doubt_smoke/
 minimal_doubt_results/workers/
+resolvable_smoke/
+resolvable_results/workers/
+resolvable_audit/
