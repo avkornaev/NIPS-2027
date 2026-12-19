@@ -1,0 +1,110 @@
+{
+  "source": "resolvable_results",
+  "manifest_sha256": "a3579cc651aa96e50328372cc9fd2a527204c15fda2a4c9e86302e7313ba2435",
+  "archive_configuration": {
+    "seeds": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ],
+    "pairs": {
+      "cat_dog": [
+        3,
+        5
+      ],
+      "auto_truck": [
+        1,
+        9
+      ]
+    },
+    "smoke": false,
+    "student_epochs": 20,
+    "observer_epochs": 25,
+    "split_seed": 2027,
+    "threads": 4,
+    "inputs": {
+      "data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+      "data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+      "data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+      "data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+      "data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154",
+      "test_batch": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831"
+    },
+    "source_sha256": {
+      "minimal_doubt_observer.py": "d3c72dddb3d78c3e3286d65991d355879834d16e9c4fce40c4c2b2352091577f",
+      "resolvable_observer.py": "03b69488333d6cd0735112bf0f7c18e86a2ec4a81f277ffe5b9940d23bf670df",
+      "minimal_doubt_analysis.py": "3bebcb2f5d4a8330950f1f52aad2c0fa3af18e501b554d8bd5e866c370f36f1a",
+      "run_minimal_doubt.py": "489879f09f055be1621a5a9bdd9ef346c617900c3d744fab0460a14957814e78",
+      "run_resolvable.py": "05793e758264ea8d93dadac776870fd97b114d863a3a58c2fe73636a1a4e6774",
+      "resolvable_analysis.py": "4de8c2347462af886096208a249af08e5c3456efa8c58a6408fcec438469958a"
+    },
+    "human_sha256": "9b36b4550349af56c79083356312eb4af856cc5fd3caf1f669d40b9d0bbb69ff",
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "hardware": [
+      "NVIDIA L40",
+      "NVIDIA L40"
+    ],
+    "jobs": {
+      "cuda:0": [
+        "cat_dog:200",
+        "cat_dog:202",
+        "cat_dog:204",
+        "cat_dog:206",
+        "cat_dog:208",
+        "auto_truck:201",
+        "auto_truck:203",
+        "auto_truck:205",
+        "auto_truck:207",
+        "auto_truck:209"
+      ],
+      "cuda:1": [
+        "cat_dog:201",
+        "cat_dog:203",
+        "cat_dog:205",
+        "cat_dog:207",
+        "cat_dog:209",
+        "auto_truck:200",
+        "auto_truck:202",
+        "auto_truck:204",
+        "auto_truck:206",
+        "auto_truck:208"
+      ]
+    }
+  },
+  "split_hashes": {
+    "cat_dog": {
+      "observer": "225f6756b4ec47c0fa0e111a0774bd0c57967b5b02c8e846ced6f6f7bfbfbccb",
+      "student": "beca23386262b1032851c3eaa9828f04dd41b70f4e0f5973a687a312d49b0c99",
+      "test": "fc219bee4bcd5b625efbf92759c429482424a89719c96183825030906e22b20b",
+      "validation": "d6e423ff5753f5321fedf7d05c28589494af5f28d7833199399410c9ed4390d3"
+    },
+    "auto_truck": {
+      "observer": "0b80533be594d4ced6d3a571de490504c1bc4d1d5064e737dd8eef4ebca3917a",
+      "student": "65226b92818c51e0653a3c17837ca8e356f91746c74368cff456a9e6529de506",
+      "test": "08b221beafd4e0fa4c4619fca1d87154c09f5f44923247e6c8cfb9246ef810de",
+      "validation": "ccf81f75ce0c13332725de43df18932935eb8204c4c153ff4aed0c8b3239ee12"
+    }
+  },
+  "diagnostic_source_sha256": {
+    "diagnostic_analysis.py": "cca777fb617ecaf3ed175b712a5abd3d55639de4d3cad63d69688511907570ea",
+    "diagnostic_localization.py": "36da13087c9d33a83748d656dbcd935f831b166fa2d50e11b7bc3cab9830e77b",
+    "run_diagnostics.py": "c6bf2d9addcb0bd3e87ba5278c558dd185b3e076922151b5a4058c1971c8ad39"
+  },
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.2"
+}
