@@ -4,3 +4,6 @@ minimal_doubt_results/workers/
 resolvable_smoke/
 resolvable_results/workers/
 resolvable_audit/
+diagnostic_smoke/
+spatial_smoke/
+spatial_results/workers/
